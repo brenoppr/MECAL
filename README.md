@@ -3,7 +3,7 @@
 > **Status:** Artigo Aceito! Atualmente em fase de desenvolvimento da versão *camera-ready*.
 
 Bem-vindo ao repositório do **MECAL** (Mascaramento por Clusterização de Embeddings e Rotulagem Automática). 
-Este projeto é de autoria de **Breno P. R.**, **Guilherme Araujo Thomaz** e **Miguel Elias Mitre Campista**, desenvolvido em conjunto com a **Rede Nacional de Ensino e Pesquisa (RNP)**.
+Este projeto é de autoria de **Breno Valente Manhães**, **Guilherme Araujo Thomaz** e **Miguel Elias Mitre Campista**, desenvolvido em conjunto com a **Rede Nacional de Ensino e Pesquisa (RNP)**.
 
 > 🔗 **Repositório Oficial:** [https://github.com/GTA-UFRJ/MECAL](https://github.com/GTA-UFRJ/MECAL)
 
